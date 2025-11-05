@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Shoxjahon — Portfolio</title>
+  <meta name="description" content="Shoxjahon Avezov — Portfolio: web developer, designer.">
+  <style>
+    :root{
+      --bg:#b30000;
+      --card:#0b1220;
+      --muted:#94a3b8;
+      --accent:#994e4e;
+      --glass: rgba(3, 73, 179, 0.116);
+      --maxw:1100px;
+      --radius:12px;
+      --ff: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:var(--ff);
+      background: radial-gradient(1200px 600px at 10% 10%, rgba(124,58,237,0.12), transparent),
+                  linear-gradient(180deg,#8d1d1d 0%, #071428 100%);
+      color:#e6eef8;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+      padding:40px 20px;
+      display:flex;
+      justify-content:center;
+      align-items:flex-start;
+    }
+    .wrap{width:100%;max-width:var(--maxw)}
+
+    header{
+      display:flex;align-items:center;justify-content:space-between;margin-bottom:28px;
+    }
+    .logo{display:flex;gap:12px;align-items:center}
+    .logo .mark{
+      width:52px;height:52px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#4c1d95);display:flex;align-items:center;justify-content:center;font-weight:700;color:white;font-size:18px;box-shadow:0 6px 18px rgba(124,58,237,0.12);
+    }
+    nav{display:flex;gap:18px}
+    nav a{color:var(--muted);text-decoration:none;font-size:15px}
+    nav a:hover{color:var(--accent)}
+
+    .hero{
+      display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:stretch;margin-bottom:24px;
+    }
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);border-radius:var(--radius);padding:22px;box-shadow:0 6px 30px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)}
+
+    .intro h1{font-size:28px;margin:0 0 8px}
+    .intro p{color:var(--muted);margin:0 0 16px}
+    .cta{display:flex;gap:12px}
+    .btn{padding:10px 14px;border-radius:10px;border:0;cursor:pointer;font-weight:600}
+    .btn-primary{background:linear-gradient(90deg,var(--accent),#4c1d95);color:white}
+    .btn-ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+
+    .profile{
+      display:flex;flex-direction:column;gap:14px;align-items:center;text-align:center
+    }
+    .avatar{width:160px;height:160px;border-radius:18px;background:linear-gradient(180deg,#0e1b2b,#082436);display:flex;align-items:center;justify-content:center;font-size:48px;color:rgba(255,255,255,0.9);font-weight:700}
+    .small-meta{color:var(--muted);font-size:14px}
+
+    .sections{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:12px}
+    section h2{margin:0 0 12px;font-size:18px}
+    .projects .project{display:flex;flex-direction:column;gap:8px;padding:12px;border-radius:10px;background:var(--glass);border:1px solid rgba(255,255,255,0.025)}
+    .project .title{font-weight:700}
+    .tags{display:flex;gap:8px;flex-wrap:wrap}
+    .tag{font-size:12px;padding:6px 8px;border-radius:8px;background:rgba(255,255,255,0.02);color:var(--muted)}
+
+    .skills{display:flex;flex-direction:column;gap:8px}
+    .skill{display:flex;justify-content:space-between;align-items:center}
+    .progress{height:8px;border-radius:999px;background:rgba(255,255,255,0.04);width:100%;margin-left:12px;overflow:hidden}
+    .progress > i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--accent),#4c1d95)}
+
+    footer{margin-top:22px;color:var(--muted);font-size:14px;text-align:center}
+
+    
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .sections{grid-template-columns:1fr}
+      nav{display:none}
+    }
+
+    
+    .flex{display:flex;align-items:center}
+    .gap-8{gap:8px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">
+        <div class="mark">SHOX</div>
+        <div>
+          <div style="font-weight:700">Shoxjahon Avezov</div>
+          <div style="font-size:12px;color:var(--muted)">Frontend developer • Dizayner</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="hero">
+        <div class="card intro">
+          <h1>Assalomu alaykum — men Shoxjahon, frontend developer</h1>
+          <p>Men zamonaviy, responsiv va tezkor veb sahifalar yarataman. HTML, CSS va ozgina JavaScript bilan UI/UX yechimlari tayyorlashga ixtisoslashganman.</p>
+          <div class="cta">
+            <button class="btn btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Bog'lanish</button>
+            <a class="btn btn-ghost" href="#projects">Loyihalarim</a>
+          </div>
+
+          <div style="margin-top:18px;display:flex;gap:12px;flex-wrap:wrap">
+            <div class="card" style="padding:10px;display:flex;flex-direction:column;min-width:140px">
+              <div style="font-size:12px;color:var(--muted)">Tajriba</div>
+              <div style="font-weight:700">1+ yil</div>
+            </div>
+            <div class="card" style="padding:10px;display:flex;flex-direction:column;min-width:140px">
+              <div style="font-size:12px;color:var(--muted)">Loyihalar</div>
+              <div style="font-weight:700">1+</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="card profile">
+          <div class="avatar">SHOX</div>
+          <div style="font-weight:700">Shoxjahon Avezov</div>
+          <div class="small-meta">Xorazm, O'zbekiston</div>
+          <div style="font-size:14px;color:var(--muted)">Email: shoxjahon.avezov.3838@gmail.com</div>
+        </aside>
+      </div>
+
+      <div class="sections">
+        <section id="about" class="card">
+          <h2>About</h2>
+          <p style="color:var(--muted);margin-top:0">Men responsiv veb-saytlar va toza UI yaratishga e'tibor beraman. Loyihalarim shaxsiy portfolio, landig sahifalar va kichik biznes saytlarini o'z ichiga oladi.</p>
+          <ul style="color:var(--muted);margin-top:12px;padding-left:18px">
+            <li>HTML5 & CSS3</li>
+            <li>Responsive design</li>
+            <li>Cross-browser testing</li>
+          </ul>
+        </section>
+
+        <section id="projects" class="card projects">
+          <h2>Projects</h2>
+          <div class="project">
+            <div class="title">Creative Agency Site</div>
+            <div class="desc" style="color:var(--muted)">Landing page for an imaginary creative agency with responsive layout.</div>
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">Responsive</span>
+            </div>
+          </div>
+
+          <div class="project">
+            <div class="title">E-commerce Mockup</div>
+            <div class="desc" style="color:var(--muted)">Product grid and simple checkout UI (mock).</div>
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS Grid</span>
+            </div>
+          </div>
+
+          <div class="project">
+            <div class="title">Portfolio Redesign</div>
+            <div class="desc" style="color:var(--muted)">Personal portfolio with case studies and contact form.</div>
+            <div class="tags">
+              <span class="tag">UI/UX</span>
+              <span class="tag">Prototype</span>
+            </div>
+          </div>
+        </section>
+
+        <section id="skills" class="card">
+          <h2>Skills</h2>
+          <div class="skills">
+            <div class="skill"><div>HTML</div><div style="color:var(--muted)">50%</div></div>
+            <div class="progress" aria-hidden><i style="width:50%"></i></div>
+
+            <div class="skill"><div>CSS</div><div style="color:var(--muted)">50%</div></div>
+            <div class="progress" aria-hidden><i style="width:50%"></i></div>
+
+            <div class="skill"><div>Responsive</div><div style="color:var(--muted)">50%</div></div>
+            <div class="progress" aria-hidden><i style="width:50%"></i></div>
+          </div>
+        </section>
+
+        <section id="contact" class="card">
+          <h2>Contact</h2>
+          <p style="color:var(--muted)">Loyihalar yoki hamkorlik uchun murojaat qiling.</p>
+          <form onsubmit="event.preventDefault();alert('Rahmat! Murojaatingiz qabul qilindi.');" style="display:flex;flex-direction:column;gap:8px;margin-top:8px">
+            <input placeholder="Ismingiz" required style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit">
+            <input type="email" placeholder="Email" required style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit">
+            <textarea placeholder="Xabar" rows="4" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit"></textarea>
+            <button class="btn btn-primary" type="submit">Yuborish</button>
+          </form>
+        </section>
+      </div>
+
+      <footer class="card">
+        © 2025 Shoxjahon Avezov — Barcha huquqlar himoyalangan
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
